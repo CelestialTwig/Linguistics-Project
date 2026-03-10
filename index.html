@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linguistics Project - Syntax Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<div class="game-area">
+    <div class="word-profile">
+        <h2 class="word-name">Loading sentence...</h2>
+    </div>
+</div>
+
+<div class="utility-area">
+    <div class="approve">UK English</div>
+    <div class="reject">USA English</div>
+</div>
+
+<div id="custom-alert" class="alert-overlay" style="display: none;">
+    <div class="alert-box">
+        <h1>Quiz Results</h1>
+        <div class="score-summary">
+            <div class="score-item">
+                <span id="final-score">0</span>
+                <label>Correct</label>
+            </div>
+            <div class="score-item">
+                <span id="final-wrong">0</span>
+                <label>Incorrect</label>
+            </div>
+        </div>
+        
+        <div class="results-lists">
+            <div class="list-section">
+                <h3>Your UK Choices</h3>
+                <p class="approved-results"></p>
+            </div>
+            <div class="list-section">
+                <h3>Your USA Choices</h3>
+                <p class="rejected-results"></p>
+            </div>
+        </div>
+        <button class="restart-btn" onclick="location.reload()">Play Again</button>
+    </div>
+</div>
+
+<div id="custom-alert-2" class="alert-overlay-2" style="display: none;">
+    <div class="alert-box-2">
+        <h1 class="correct-false">CORRECT!</h1>
+        <p>Click anywhere to continue</p>
+    </div>
+</div>
+
+<script src="script.js"></script>   
+</body>
+</html>

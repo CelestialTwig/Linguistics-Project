@@ -14,7 +14,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ];
 
     const usaList = [
-        "I just finished my homework.", // Past Simple! 
+        "I just finished my homework.", // Past Simple!! 
         "She already ate.", // Past Simple [cite: 17]
         "I have a new phone.", // Possession 'have' [cite: 25]
         "She has two brothers.", // Possession 'has' [cite: 26]
